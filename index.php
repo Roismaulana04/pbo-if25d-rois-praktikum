@@ -4,8 +4,12 @@ require('./PropertyConstant.php');
 
 use Pbo\Marketplace\Produk;
 
+class Barang {
+    use produk;
+}
+
 //object
-$produk = new produk();
+$produk = new Barang();
 
 $produk->setKode('P0001')->setNama('Laptop')->setHarga(10000000)->setStok(5);
 //$produk->kode = 'P0001';
